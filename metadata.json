@@ -1,0 +1,6 @@
+{
+  "name": "Créateur de Livres Illustrés",
+  "description": "Studio interactif permettant de concevoir, d'éditer et de lire des contes illustrés avec des animations d'entrée. Exportez vos livres en HTML5 autonome, e-Pub 3 ou PDF imprimable d'un clic.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
